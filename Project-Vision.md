@@ -22,7 +22,7 @@ Visualizations of the DFINITY blockchain and network are also things we’d like
 
 ## By the Community, For the Community
 
-This project was borne out of the DFINITY Telegram group “Mission Control”, a welcoming place where the DFINITY development community has grown from just a few members to its current size of over 200. This group is filled with intelligent people partaking in thoughtful and engaging conversations about DFINITY technology. We are passionate about DFINITY and we want to build things to help it to succeed. DFINITY Explorer is the perfect “mission” to be backed by the collective knowledge and experience of this community.
+This project was borne out of the DFINITY Telegram group “Mission Control”, a welcoming place where the DFINITY development community has grown from just a few members to its current size of over 300. This group is filled with intelligent people partaking in thoughtful and engaging conversations about DFINITY technology. We are passionate about DFINITY and we want to build things to help it to succeed. DFINITY Explorer is the perfect “mission” to be backed by the collective knowledge and experience of this community.
 
 DFINITY Explorer is an open source project, which has benefits such as transparency, reliability, and security. It will be created and supported by the worldwide DFINITY development community, harnessing the collective power of the crowd to lead to great ideas, fast development, and prompt troubleshooting when problems arise.
 
@@ -31,7 +31,7 @@ We will benefit from being part of the global open source community, collaborati
 
 ## Plan
 
-We are currently in the process building a team of developers who are interested in contributing their ideas and development experience to the project. We will divide the project tasks based on team members’ interests, expertise, and availability. We have a Telegram group for the project, as well as an organization and repository on GitHub (https://github.com/dfinityexplorer) which contains a basic prototype of a DFINITY Explorer home page, which is published at https://www.dfinityexplorer.org. We may choose to have periodic video meetings to discuss progress and goals.
+We are currently in the process building a team of developers who are interested in contributing their ideas and development experience to the project. We will divide the project tasks based on team members’ interests, expertise, and availability. We have a Telegram group for the project (30+ members), as well as an organization and repository on GitHub (https://github.com/dfinityexplorer) which contains a basic prototype of a DFINITY Explorer home page, which is published at https://www.dfinityexplorer.org. We may choose to have periodic video meetings to discuss progress and goals.
 
 By DFINITY mainnet launch, our focus will be to have an MVP version of DFINITY Explorer ready to go which provides basic functionality similar to a website like Etherchain Light. From there we will add functionality and features over time, taking DFINITY Explorer toward a more fully-featured block explorer such as etherscan.io, and adding more advanced features like an API to help developers build DFINITY apps by providing a convenient and simple way to read data from the DFINITY network.
 
