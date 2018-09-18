@@ -2,7 +2,7 @@ To run the web app locally after cloning the repo, navigate to the directory of 
 
 > npm install
 
-Enter the following command to run the web in development mode at http://localhost:3000 in your web browser:
+Enter the following command to run the app in development mode at http://localhost:3000 in your web browser:
 
 > npm start
 
