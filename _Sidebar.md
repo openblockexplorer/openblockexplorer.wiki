@@ -2,7 +2,7 @@
 
 [[Project Vision]]
 
-[[Running Website Locally]]
+[[Running Web App Locally]]
 
 [[Source Code Comments Format]]
 
