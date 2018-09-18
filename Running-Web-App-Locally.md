@@ -1,4 +1,4 @@
-For anyone who wants to clone the repo and run the web app locally, navigate to the directory of the project in terminal/command prompt and enter the following command to install the dependencies the project:
+To clone the repo and run the web app locally, navigate to the directory of the project in terminal/command prompt and enter the following command to install the dependencies the project:
 
 > npm install
 
