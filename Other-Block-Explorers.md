@@ -8,6 +8,7 @@
 * [DigiExplorer](https://digiexplorer.info/) is an open-source Digibyte (Insight) blockchain explorer with complete REST and websocket APIs that can be used for writing web wallets and other apps that need more advanced blockchain queries than provided by digibyted RPC. Runs in NodeJS, uses AngularJS for the front-end, and LevelDB for storage. [GitHub repo](https://github.com/digibyte/insight)
 * [ARK Explorer](https://explorer.ark.io/) A Blockchain Explorer for ARK using Vue.js and Tailwind CSS. [GitHub repo](https://github.com/ArkEcosystem/explorer)
 * [Callisto Network | Blockchain Explorer](https://cloexplorer.org/home) is an open source Callisto Network Blockchain Explorer. [GitHub repo](https://github.com/chainkorea/clo-explorer)
+* [EthereumClassic Block Explorer](http://etherhub.io/home) is an open source Blockchain Explorer which uses Angular and MongoDB. [GitHub repo](https://github.com/ethereumproject/explorer)
 
 ### Closed Source
 * [Blockchain.info](https://www.blockchain.com/en/explorer)
