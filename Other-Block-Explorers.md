@@ -9,6 +9,7 @@
 * [ARK Explorer](https://explorer.ark.io/) A Blockchain Explorer for ARK using Vue.js and Tailwind CSS. [GitHub repo](https://github.com/ArkEcosystem/explorer)
 * [Callisto Network | Blockchain Explorer](https://cloexplorer.org/home) is an open source Callisto Network Blockchain Explorer. [GitHub repo](https://github.com/chainkorea/clo-explorer)
 * [EthereumClassic Block Explorer](http://etherhub.io/home) is an open source Blockchain Explorer which uses Angular and MongoDB. [GitHub repo](https://github.com/ethereumproject/explorer)
+* [@polkadot/apps](https://poc-2.polkadot.io/#/explorer) is a Portal into the Polkadot network which provides a view and interaction layer from a browser. [GitHub repo](https://github.com/polkadot-js/apps)
 
 ### Closed Source
 * [Blockchain.info](https://www.blockchain.com/en/explorer)
